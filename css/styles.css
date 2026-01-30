@@ -1,0 +1,291 @@
+/* --- GENERAL --- */
+body {
+  background: #f8fafd;
+  color: #233042;
+  font-family: 'Segoe UI', 'Rubik', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Rubik', 'Segoe UI', Arial, sans-serif;
+  color: #17395c;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  box-shadow: 0 2px 12px #17395c10;
+}
+
+/* Match logo height to button height and align it */
+.navbar-brand img {
+  height: 50px;         /* Adjust to match button height */
+  width: auto;          /* Keep aspect ratio */
+  max-width: 80px;
+  vertical-align: middle;
+  display: inline-block;
+  /* Optional: slightly round corners for visual balance */
+  border-radius: 8px;
+  /* Adjust margin to center logo with buttons vertically */
+  margin-top: -4px;
+  margin-bottom: -4px;
+}
+
+
+.navbar .btn {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-radius: 7px;
+}
+
+/* --- HERO SECTION --- */
+section.bg-light {
+  background-color: #f4f7fc !important;
+}
+
+/* --- SEARCH BAR --- */
+form#search-form input[type="text"], 
+form#search-form input[type="search"] {
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border: 2px solid #d5e3f3;
+  box-shadow: none;
+  height: 48px;
+}
+form#search-form button {
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  font-size: 16px;
+  height: 48px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* --- PROFESSIONAL CITY CARD GRID --- */
+.city-card {
+  border-radius: 18px;
+  transition: box-shadow 0.18s, transform 0.15s;
+  box-shadow: 0 2px 10px #133e6812;
+  background: #ffffff;
+}
+.city-card:hover {
+  box-shadow: 0 4px 24px rgba(50, 93, 184, 0.09), 0 2px 8px rgba(0,0,0,0.09);
+  transform: translateY(-4px) scale(1.03);
+}
+.city-img {
+  height: 140px;
+  object-fit: cover;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+.card-title {
+  font-size: 1.2rem;
+  color: #17395c;
+  font-weight: 600;
+}
+.card-text {
+  color: #6c757d;
+}
+
+/* --- HOMEPAGE CITY CIRCLE BUTTONS (if used) --- */
+.city-circle-link img,
+.city-circle img {
+  border: 3px solid #0d6efd;
+  object-fit: cover;
+  width: 80px;
+  height: 80px;
+  background: #f4f9ff;
+  box-shadow: 0 0 8px #0001;
+  transition: transform 0.18s, border-color 0.18s;
+}
+.city-circle-link:hover img,
+.city-circle:hover img {
+  transform: scale(1.09);
+  border-color: #ffc107;
+}
+.city-circle-link,
+.city-circle {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+/* --- PG LIST PAGE CARDS --- */
+
+.pg-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 10px #0d6efd11;
+  border: none;
+  overflow: hidden;
+  transition: box-shadow 0.14s, transform 0.13s;
+}
+.pg-card:hover {
+  box-shadow: 0 8px 26px #0d6efd15;
+  transform: translateY(-3px) scale(1.02);
+}
+
+.pg-card .card-title {
+  font-size: 1.1rem;
+  color: #145da0;
+  font-weight: 600;
+}
+.pg-card .interested-count {
+  color: #ed125e;
+  font-weight: 500;
+  margin-left: 2px;
+}
+.heart-btn {
+  border: none;
+  background: none;
+  padding: 0 0.5rem;
+  color: #ed125e;
+  cursor: pointer;
+  font-size: 1.25rem;
+  transition: color 0.15s;
+}
+.heart-btn.liked,
+.heart-btn.active {
+  color: #fc267c;
+}
+
+/* --- BREADCRUMBS --- */
+.breadcrumb {
+  background: transparent;
+  padding: 0.75rem 0 0.5rem;
+  font-size: 0.97rem;
+}
+
+/* --- DASHBOARD / PROFILE PAGE --- */
+#profile-info {
+  background: #ecf3fa;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+#interested-pg-list .pg-card {
+  margin-bottom: 1.2rem;
+}
+
+/* --- AUTH FORMS --- */
+form#login-form, form#signup-form {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #0d6efd09;
+  padding: 2.5rem 2rem 2rem 2rem;
+}
+
+form#login-form input,
+form#signup-form input {
+  margin-bottom: 1rem;
+}
+
+#login-error, #signup-error {
+  color: #df3535;
+  margin-top: 0.7rem;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #f6fbff !important;
+  color: #435371;
+  font-size: 1rem;
+  border-top: 1.5px solid #e2e8f0;
+}
+footer a {
+  color: #145da0;
+  text-decoration: underline;
+  margin: 0 0.35rem;
+  transition: color 0.15s;
+}
+footer a:hover {
+  color: #093f6a;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 991px) {
+  .city-img {
+    height: 95px;
+  }
+  form#search-form input[type="text"] {
+    width: 95% !important;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar .btn {
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+  section.bg-light, .city-card, .pg-card {
+    border-radius: 13px !important;
+  }
+  .card-body {
+    padding: 0.9rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .container, section.container {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  .city-img, .city-card img, .city-card .card-img-top {
+    height: 82px !important;
+    width: 100%;
+  }
+  h1, .display-5 {
+    font-size: 1.45rem;
+  }
+}
+
+
+/* --- BOOKING PAGE --- */
+.book-now-btn {
+  font-size: 1.08rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px #19875422, 0 0.5px 3px #0e4c1c11;
+  border-radius: 9px;
+  letter-spacing: 0.04rem;
+  transition: background 0.16s, box-shadow 0.16s, transform 0.1s;
+}
+.book-now-btn:hover, .book-now-btn:focus {
+  background: #157347 !important;
+  color: #fff !important;
+  transform: translateY(-2px) scale(1.025);
+  box-shadow: 0 6px 20px #19875433, 0 1.5px 5px #0e4c1c22;
+  text-decoration: none;
+}
+.book-now-btn i {
+  font-size: 1.23em;
+  vertical-align: middle;
+}
+/* --- Dashboard page --- */
+#profile-info, .card-body {
+  background: #f8fafd;
+  border-radius: 12px;
+}
+.table th, .table td {
+  vertical-align: middle;
+}
+.pg-card img {
+  height: 110px;
+  object-fit: cover;
+}
+.heart-btn {
+  color: #ed125e;
+  font-size: 1.15rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 2px 10px 0 0;
+}
+.heart-btn:hover,
+.heart-btn:focus {
+  color: #fc267c;
+}
